@@ -1,0 +1,33 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Model artifacts — regenerate with: python -m src.train
+# preprocessor.pkl is small (3KB) and included
+# random_forest.joblib is >1GB — excluded, regenerate with: python -m src.train
+models/*.joblib
+
+# Dataset — download separately (BRFSS 2015)
+data/raw/
+data/processed/
+
+# Generated reports
+reports/figures/
+reports/*.csv
+
+# Jupyter
+notebooks/.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# OS
+.DS_Store
+Thumbs.db
